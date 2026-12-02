@@ -12,4 +12,4 @@ jobs:
     permissions:
       contents: read
       issues: write
-    uses: Think-Cube/workflows/.github/workflows/version-check.yml@v1.3.0
+    uses: Think-Cube/workflows/.github/workflows/version-check.yml@v1.4.0
