@@ -48,7 +48,7 @@ The image has `git`, `curl`, `jq`, `zip` and `unzip`. For other build tools, ext
 | Key | Default | Description |
 |---|---|---|
 | `image.repository` | `ghcr.io/think-cube/azure-pipelines-agent` | Agent image |
-| `image.tag` | `1.0.0` | Image tag |
+| `image.tag` | `1.0.2` | Image tag |
 | `image.digest` | `""` | Image digest; used instead of the tag when set |
 | `azp.url` | `""` | Organization URL (required) |
 | `azp.pool` | `""` | Agent pool (required) |
