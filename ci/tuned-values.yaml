@@ -1,6 +1,6 @@
 # A tuned setup: pool ID, demands, accurate scaling, limits, extra env and volumes, and a pinned image digest.
 image:
-  digest: sha256:803d3b79dec94b33cba712412de92b92cdb01139f1d5d509c54b1a8728277c3c
+  digest: sha256:0844ceb757a86a22eb94034f9112b404e23674db32f8ce18f527b20e7c04d222
 azp:
   url: https://dev.azure.com/think-cube-ci
   pool: ci
